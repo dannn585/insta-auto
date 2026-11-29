@@ -2,10 +2,52 @@
   "account": {
     "id": "17841453744504940",
     "followers_count": 24,
-    "media_count": 20,
+    "media_count": 22,
     "username": "dan_aishain"
   },
   "posts": [
+    {
+      "id": "18084893681769326",
+      "caption": "AI（Claude）に、自分の会社を辛口で採点させたら「C（方向を見直すべき）」でした。\n\nAIの社員の中に「社外の評価役」を1人置いています。その評価役に、このアカウントを白紙で見てもらいました（11/8）。\n\n刺さった指摘（そのまま）\n・機械の声と読めない画面で、1〜2秒で離れる\n・見ている自分の役に立つ話がない（会社の裏側の仕組みの話ばかり）\n\nそこから、機械の声をやめて読める大きな文字に、仕組みの話よりまねできる使い方に、そして最初の1秒に結果を出すように変えました。\n\n褒めさせない頼み方のコツは3つ。\n①「社外の人」として頼む（身内だと、やさしく褒めて終わる）\n②直させない。評価と指摘だけもらう\n③作った意図は言わない（先入観なしで見てもらう）\n\n保存して、自分のESや企画書でも1回やってみて。\nこういう頼み方をまとめたスターターキットは、コメントに「AI」と書いてくれたらDMで送ります。\n\n#Claude #AI活用 #大学生 #大学生起業 #生成AI #ChatGPT #挑戦記録",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgU8WRFuTN5/",
+      "timestamp": "2026-11-29T13:31:54+0000",
+      "files": [
+        "media/18084893681769326_1.jpg"
+      ],
+      "insights": {
+        "reach": 13,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "views": 14,
+        "ig_reels_avg_watch_time": 2134,
+        "reels_skip_rate": 78.6
+      }
+    },
+    {
+      "id": "18125898898940404",
+      "caption": "予約したはずの投稿が出ていなかった。原因はAIの秘書（Claude）が見つけて、直しました。\n\n運用を手伝っているサークルのインスタで、11/21と11/22の2本が出ていませんでした。\n\n原因：自動投稿の見回り（GitHubの予約）が、実際は1日3〜4回、4〜8時間おきにしか動いていなかった。だから夜の投稿の枠（20:30〜）に見回りが当たらない日があった。\n\n直したこと：前の日に出せなかった分は、次の日の昼に自動で出す「取り戻し」を足しました（1日最大2本まで）。\n\n2日後に確かめたら、11/22の分は11/24 14:01、11/24の分は11/25 19:33に出ていて、取りこぼしはゼロ。\n\n自動化は、作って終わりじゃなくて「本当に出たか」を確かめるところまでがセットでした。\n\nAI秘書の作り方をまとめた無料キット、ほしい人は「AI」とコメントしてください。DMで送ります。\n\n#Claude #ClaudeCode #AI活用 #自動化 #大学生起業 #生成AI #挑戦記録",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgT5ofPheFQ/",
+      "timestamp": "2026-11-29T03:48:53+0000",
+      "files": [
+        "media/18125898898940404_1.jpg"
+      ],
+      "insights": {
+        "reach": 9,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "views": 8,
+        "ig_reels_avg_watch_time": 2243,
+        "reels_skip_rate": 87.5
+      }
+    },
     {
       "id": "18128837738287084",
       "caption": "AIの社員6人で、会社っぽいことをしている大学生です。\n\n社長はぼく1人。秘書・調べる係・台本を作る係・コメントの返事を考える係…は全部AI（Claude）です。\n\nたとえば11/23の1日（実際の日報より）\n・調べる係：先週の投稿の数字をまとめた\n・秘書：予約したのに出ていなかった投稿の原因を見つけて、直した\n・台本の係：この先3日分のリールを作って予約\n・ぼく：見て「OK」と言った\n\nただし、お金・新しい投稿・外への送信・削除の4つは、AIに決めさせません。AIは下書きまで。出す前に必ず自分で確認します。\n\nフォロワーはまだ24人（11/23時点）。うまくいったことも、いかなかったことも、数字で出していきます。\n\nAI秘書の作り方をまとめた無料キット、ほしい人は「AI」とコメントしてください。DMで送ります。\n\n#Claude #AI社員 #AI活用 #大学生起業 #生成AI #挑戦記録",
@@ -18,13 +60,13 @@
         "media/18128837738287084_1.jpg"
       ],
       "insights": {
-        "reach": 24,
+        "reach": 29,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "views": 26,
-        "ig_reels_avg_watch_time": 2666,
-        "reels_skip_rate": 79.2
+        "views": 33,
+        "ig_reels_avg_watch_time": 4038,
+        "reels_skip_rate": 72.4
       }
     },
     {
@@ -44,7 +86,7 @@
         "shares": 0,
         "total_interactions": 0,
         "views": 12,
-        "ig_reels_avg_watch_time": 13346,
+        "ig_reels_avg_watch_time": 12301,
         "reels_skip_rate": 66.7
       }
     },
@@ -149,7 +191,7 @@
         "shares": 0,
         "total_interactions": 0,
         "views": 46,
-        "ig_reels_avg_watch_time": 1621,
+        "ig_reels_avg_watch_time": 1600,
         "reels_skip_rate": 87
       }
     },
@@ -170,7 +212,7 @@
         "shares": 0,
         "total_interactions": 0,
         "views": 35,
-        "ig_reels_avg_watch_time": 3021,
+        "ig_reels_avg_watch_time": 2958,
         "reels_skip_rate": 90
       }
     },
@@ -347,9 +389,9 @@
         "saved": 3,
         "shares": 0,
         "total_interactions": 3,
-        "views": 136,
-        "ig_reels_avg_watch_time": 5400,
-        "reels_skip_rate": 66.9
+        "views": 137,
+        "ig_reels_avg_watch_time": 5439,
+        "reels_skip_rate": 66.4
       }
     },
     {
