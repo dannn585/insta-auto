@@ -1,0 +1,82 @@
+<!-- 12/06 リール「レシートをClaudeに見せたら、家計簿になった」（T99・冒頭1秒で結果）。声なし（文字＋BGM）。レシート・金額は説明用の例（合計7,780円、コンビニ2,140÷食費6,800＝約3割）。 -->
+<style>
+.plan{padding:40px 36px;display:flex;flex-direction:column;gap:20px;height:100%;position:relative}
+.plan .head{font-size:40px;font-weight:900}
+.plan .head small{display:block;font-size:30px;color:#8A867B;font-weight:700}
+table.p{border-collapse:collapse;width:100%;font-size:42px}
+table.p td{border-bottom:2px solid #E6E1D5;padding:16px 10px;line-height:1.3}
+table.p td:first-child{font-weight:900;white-space:nowrap}
+table.p td.r{text-align:right;white-space:nowrap}
+table.p tr.hl td{background:#FFF8D6}
+table.p tr.sum td{border-bottom:none;border-top:4px solid #1F1E1B;font-weight:900;font-size:50px}
+.stw{position:absolute;left:0;right:0;bottom:60px;display:flex;justify-content:center}
+.stamp2{transform:rotate(-5deg);background:#1F1E1B;color:#fff;font-size:58px;font-weight:900;padding:20px 40px;border-radius:20px;white-space:nowrap}
+.print{background:#2B2A27;color:#fff;border-radius:22px;padding:40px 44px;font-size:52px;line-height:1.8;margin-top:60px}
+.print .ic{font-size:80px;line-height:1}
+.print b{font-size:54px}
+.chat.lg .me,.chat.lg .ai{font-size:52px}
+.chat.lg .photo{font-size:44px}
+.qa{font-size:46px;line-height:1.5}
+.qa li{margin:0 0 18px 0;list-style:none}
+.qa li b{margin-right:12px}
+</style>
+
+<template id="book">
+<div class="plan">
+  <div class="head">今週の出費<small>レシート6枚から（Claudeが作成）</small></div>
+  <table class="p">
+    <tr><td>スーパー</td><td class="r">2,860円</td></tr>
+    <tr class="hl"><td>コンビニ</td><td class="r">2,140円</td></tr>
+    <tr><td>外食</td><td class="r">1,800円</td></tr>
+    <tr><td>日用品</td><td class="r">980円</td></tr>
+    <tr class="sum"><td>合計</td><td class="r">7,780円</td></tr>
+  </table>
+  <div class="stw"><div class="pop" style="animation-delay:.35s"><div class="stamp2">写真1枚から</div></div></div>
+</div>
+</template>
+
+<template id="photo">
+<div class="chat">
+  <div class="print pop">
+    <div class="ic">🧾</div>
+    <b>1週間分のレシート（写真）</b><br>
+    スーパー ×2　コンビニ ×2<br>
+    ラーメン屋 ×1<br>
+    ドラッグストア ×1
+  </div>
+</div>
+</template>
+
+<template id="ask">
+<div class="chat lg" style="justify-content:center">
+  <div class="me"><div class="photo"><div class="ic">🧾</div>レシート6枚の写真</div>
+  <div style="margin-top:16px"><b class="mark">費目ごとに金額を表</b>にして。<br><b>コンビニは別に</b>数えて</div></div>
+</div>
+</template>
+
+<template id="tell">
+<div class="chat lg" style="justify-content:center">
+  <div class="me">使いすぎてる所ある？</div>
+  <div class="ai in" style="animation-delay:.4s">食費6,800円のうち<br><b class="mark">コンビニが約3割</b>です。<br>飲み物とお菓子が多めです。</div>
+</div>
+</template>
+
+<template id="plan">
+<div class="plan">
+  <div class="head">来週の予算 6,000円<small>「どう分ける？」への答え</small></div>
+  <table class="p">
+    <tr><td>スーパー</td><td class="r">3,500円</td></tr>
+    <tr class="hl"><td>コンビニ</td><td class="r"><b class="mark">1,000円</b></td></tr>
+    <tr><td>外食</td><td class="r">1,500円</td></tr>
+    <tr class="sum"><td>合計</td><td class="r">6,000円</td></tr>
+  </table>
+</div>
+</template>
+
+<template id="cta">
+<div class="big">
+  <div class="sub" style="font-size:48px">コメント欄に</div>
+  <div class="num pop" style="font-size:260px">AI</div>
+  <div class="sub" style="font-size:48px">と書くだけ</div>
+</div>
+</template>

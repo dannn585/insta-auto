@@ -1,0 +1,78 @@
+<!-- 12/04 リール「授業プリントをClaudeに見せたら、小テストになった」（T99・冒頭1秒で結果）。声なし（文字＋BGM）。プリント・問題は説明用の例。 -->
+<style>
+.plan{padding:40px 36px;display:flex;flex-direction:column;gap:20px;height:100%;position:relative}
+.plan .head{font-size:40px;font-weight:900}
+.plan .head small{display:block;font-size:30px;color:#8A867B;font-weight:700}
+table.p{border-collapse:collapse;width:100%;font-size:42px}
+table.p td{border-bottom:2px solid #E6E1D5;padding:16px 10px;line-height:1.3}
+table.p td:first-child{font-weight:900;white-space:nowrap}
+table.p td.r{text-align:right;white-space:nowrap}
+table.p tr.hl td{background:#FFF8D6}
+table.p tr.sum td{border-bottom:none;border-top:4px solid #1F1E1B;font-weight:900;font-size:50px}
+.stw{position:absolute;left:0;right:0;bottom:60px;display:flex;justify-content:center}
+.stamp2{transform:rotate(-5deg);background:#1F1E1B;color:#fff;font-size:58px;font-weight:900;padding:20px 40px;border-radius:20px;white-space:nowrap}
+.print{background:#2B2A27;color:#fff;border-radius:22px;padding:40px 44px;font-size:52px;line-height:1.8;margin-top:60px}
+.print .ic{font-size:80px;line-height:1}
+.print b{font-size:54px}
+.chat.lg .me,.chat.lg .ai{font-size:52px}
+.chat.lg .photo{font-size:44px}
+.qa{font-size:46px;line-height:1.5}
+.qa li{margin:0 0 18px 0;list-style:none}
+.qa li b{margin-right:12px}
+</style>
+
+<template id="quiz">
+<div class="plan">
+  <div class="head">一問一答 小テスト<small>経済学入門「需要と供給」（Claudeが作成）</small></div>
+  <ol class="qa">
+    <li><b>Q1</b>価格が上がると、需要量は？</li>
+    <li><b>Q2</b>需要と供給が一致する価格は？</li>
+    <li><b>Q3</b>供給が増えると、価格は？</li>
+    <li><b>Q4</b>コーヒーと紅茶のような関係は？</li>
+    <li><b>Q5</b>需要曲線は右上がり？右下がり？</li>
+  </ol>
+  <div class="stw"><div class="pop" style="animation-delay:.35s"><div class="stamp2">プリント1枚から</div></div></div>
+</div>
+</template>
+
+<template id="photo">
+<div class="chat">
+  <div class="print pop">
+    <div class="ic">📄</div>
+    <b>経済学入門 第8回（写真）</b><br>
+    需要と供給<br>
+    ・需要曲線は右下がり<br>
+    ・均衡価格<br>
+    ・代替財と補完財
+  </div>
+</div>
+</template>
+
+<template id="ask">
+<div class="chat lg" style="justify-content:center">
+  <div class="me"><div class="photo"><div class="ic">📄</div>授業プリントの写真</div>
+  <div style="margin-top:16px">このプリントから<b class="mark">一問一答を10問</b>。<br><b>答えは最後</b>にまとめて</div></div>
+</div>
+</template>
+
+<template id="why">
+<div class="chat lg" style="justify-content:center">
+  <div class="me">Q3：<b>上がる</b></div>
+  <div class="ai in" style="animation-delay:.4s">おしい、答えは<b class="mark">「下がる」</b>。<br>売りたい量が増えて余るので、<br>値段を下げないと売れないから。</div>
+</div>
+</template>
+
+<template id="redo">
+<div class="chat lg" style="justify-content:center">
+  <div class="me"><b class="mark">まちがえた所だけ</b><br>もう1回出して</div>
+  <div class="ai in" style="animation-delay:.4s">Q3を言い方を変えて：<br>豊作でキャベツが大量にとれた。<br>キャベツの値段はどうなる？</div>
+</div>
+</template>
+
+<template id="cta">
+<div class="big">
+  <div class="sub" style="font-size:48px">コメント欄に</div>
+  <div class="num pop" style="font-size:260px">AI</div>
+  <div class="sub" style="font-size:48px">と書くだけ</div>
+</div>
+</template>
