@@ -2,10 +2,31 @@
   "account": {
     "id": "17841453744504940",
     "followers_count": 22,
-    "media_count": 23,
+    "media_count": 24,
     "username": "dan_aishain"
   },
   "posts": [
+    {
+      "id": "18078301781485858",
+      "caption": "バイトのシフト表の写真をClaudeに見せたら、今月のバイト代を出してくれました💴\n\n①シフト表を撮る\n②「12月のバイト代を計算して。時給1,100円、6時間の日は休憩1時間」と一言そえて送る\n③1日ずつの時間と合計を表で返してくれる\n\n「目標は5万円。あと何時間入ればいい？」と聞けば、足りない時間まで出してくれます。\n写真の読み間違いがあることもあるので、日付と時間だけは自分の目で確認を。\n\n※画面は説明用の例です\n\n保存して、給料日の前に1回やってみて。\nこういう頼み方をまとめたスターターキットは、コメントに「AI」と書いてくれたらDMで送ります。\n\n#Claude #AI活用 #大学生 #バイト #一人暮らし #生成AI #お金の管理",
+      "comments_count": 0,
+      "like_count": 1,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgkfssOMCUm/",
+      "timestamp": "2026-12-05T14:29:23+0000",
+      "files": [
+        "media/18078301781485858_1.jpg"
+      ],
+      "insights": {
+        "reach": 106,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "views": 115,
+        "ig_reels_avg_watch_time": 5621,
+        "reels_skip_rate": 81
+      }
+    },
     {
       "id": "18156525484469681",
       "caption": "授業プリントの写真をClaudeに見せたら、そのまま小テストになりました📄\n\n①授業のプリントを撮る\n②「このプリントから一問一答を10問。答えは最後にまとめて」と一言そえて送る\n③答えを打つと採点してくれて、まちがえた所は理由まで説明してくれる\n\n最後に「まちがえた所だけもう1回」で、苦手な所だけくり返せます。\nプリントを眺めるだけの勉強より、ずっと頭に残ります。\n\n※画面は説明用の例です\n\n保存して、テスト前に1回やってみて。\nこういう頼み方をまとめたスターターキットは、コメントに「AI」と書いてくれたらDMで送ります。\n\n#Claude #AI活用 #大学生 #テスト勉強 #期末テスト #生成AI #勉強法",
@@ -18,13 +39,13 @@
         "media/18156525484469681_1.jpg"
       ],
       "insights": {
-        "reach": 3,
+        "reach": 6,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "views": 3,
-        "ig_reels_avg_watch_time": 1982,
-        "reels_skip_rate": 66.7
+        "views": 6,
+        "ig_reels_avg_watch_time": 1343,
+        "reels_skip_rate": 83.3
       }
     },
     {
