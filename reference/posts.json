@@ -2,10 +2,31 @@
   "account": {
     "id": "17841453744504940",
     "followers_count": 22,
-    "media_count": 24,
+    "media_count": 25,
     "username": "dan_aishain"
   },
   "posts": [
+    {
+      "id": "18030017957929806",
+      "caption": "1週間分のレシートの写真をClaudeに見せたら、家計簿になりました🧾\n\n①1週間分のレシートを並べて撮る\n②「費目ごとに金額を表にして。コンビニは別に数えて」と一言そえて送る\n③表と合計に加えて「コンビニが食費の約3割」のように、使いすぎた所も教えてくれる\n\n「来週は6,000円で過ごしたい。どう分ける？」と聞けば、予算の分け方まで出してくれます。\n読み間違いがあることもあるので、合計だけは自分でも確認を。\n\n※画面は説明用の例です\n\n保存して、週末に1回やってみて。\nこういう頼み方をまとめたスターターキットは、コメントに「AI」と書いてくれたらDMで送ります。\n\n#Claude #AI活用 #大学生 #家計簿 #一人暮らし #節約 #生成AI",
+      "comments_count": 0,
+      "like_count": 0,
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgm-8idMRlO/",
+      "timestamp": "2026-12-06T13:40:53+0000",
+      "files": [
+        "media/18030017957929806_1.jpg"
+      ],
+      "insights": {
+        "reach": 24,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 0,
+        "views": 28,
+        "ig_reels_avg_watch_time": 2154,
+        "reels_skip_rate": 91.3
+      }
+    },
     {
       "id": "18078301781485858",
       "caption": "バイトのシフト表の写真をClaudeに見せたら、今月のバイト代を出してくれました💴\n\n①シフト表を撮る\n②「12月のバイト代を計算して。時給1,100円、6時間の日は休憩1時間」と一言そえて送る\n③1日ずつの時間と合計を表で返してくれる\n\n「目標は5万円。あと何時間入ればいい？」と聞けば、足りない時間まで出してくれます。\n写真の読み間違いがあることもあるので、日付と時間だけは自分の目で確認を。\n\n※画面は説明用の例です\n\n保存して、給料日の前に1回やってみて。\nこういう頼み方をまとめたスターターキットは、コメントに「AI」と書いてくれたらDMで送ります。\n\n#Claude #AI活用 #大学生 #バイト #一人暮らし #生成AI #お金の管理",
@@ -23,7 +44,7 @@
         "shares": 0,
         "total_interactions": 1,
         "views": 115,
-        "ig_reels_avg_watch_time": 5621,
+        "ig_reels_avg_watch_time": 5687,
         "reels_skip_rate": 81
       }
     },
@@ -44,7 +65,7 @@
         "shares": 0,
         "total_interactions": 0,
         "views": 6,
-        "ig_reels_avg_watch_time": 1343,
+        "ig_reels_avg_watch_time": 1982,
         "reels_skip_rate": 83.3
       }
     },
