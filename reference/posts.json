@@ -1,7 +1,7 @@
 {
   "account": {
     "id": "17841453744504940",
-    "followers_count": 22,
+    "followers_count": 21,
     "media_count": 25,
     "username": "dan_aishain"
   },
@@ -18,13 +18,13 @@
         "media/18030017957929806_1.jpg"
       ],
       "insights": {
-        "reach": 24,
+        "reach": 27,
         "saved": 0,
         "shares": 0,
         "total_interactions": 0,
-        "views": 28,
-        "ig_reels_avg_watch_time": 2154,
-        "reels_skip_rate": 91.3
+        "views": 31,
+        "ig_reels_avg_watch_time": 2114,
+        "reels_skip_rate": 88.5
       }
     },
     {
